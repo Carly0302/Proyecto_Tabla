@@ -1,0 +1,98 @@
+body {
+  background: #f0f0f0;
+  font-family: Arial;
+  margin: 0;
+  padding: 0;
+}
+
+.contenedor {
+  padding: 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+input {
+  padding: 5px;
+  margin: 3px;
+}
+
+button {
+  background: #333;
+  color: #fff;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  margin: 3px;
+}
+
+button:active {
+  transform: translateY(2px);
+}
+
+#guardar:active {
+  background: #000000b4;
+}
+
+#cancelar {
+  background: #666;
+}
+
+#cancelar:active {
+  background: #444;
+}
+
+.oculto {
+  display: none;
+}
+
+hr {
+  margin: 15px 0;
+}
+
+/* TABLA */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background: #fff;
+  border: 1px solid #ccc;
+}
+
+/* Titulos */
+th {
+  padding: 8px;
+  text-align: left;
+  border: 1px solid #ccc;
+  background: #333;
+  color: #fff;
+  cursor: pointer;
+}
+
+th:hover {
+  background: #555;
+}
+
+/* Datos */
+td {
+  padding: 8px;
+  text-align: left;
+  border: 1px solid #ccc;
+}
+
+.editar {
+  background: #ffaa00;
+  color: #000;
+  margin-right: 5px;
+}
+
+.editar:active {
+  background: #cc8800;
+}
+
+.eliminar {
+  background: #cc0000;
+}
+
+.eliminar:active {
+  background: #990000;
+}

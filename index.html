@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Tabla</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <div class="contenedor">
+    <h2>Agregar elemento</h2>
+    
+    <input id="nombre" placeholder="nombre">
+    <input id="categoria" placeholder="categoría">
+    <input id="año" placeholder="año">
+    
+    <button id="guardar">Guardar</button>
+    <button id="cancelar" class="oculto">Cancelar</button>
+    
+    <hr>
+    
+    <input id="buscar" placeholder="buscar...">
+    
+    <table>
+      <thead>
+        <tr>
+          <th onclick="ordenar('nombre')">Nombre</th>
+          <th onclick="ordenar('categoria')">Categoría</th>
+          <th onclick="ordenar('año')">Año</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+  
+      <tbody id="tabla">
+        <tr>
+          <td>iPhone</td>
+          <td>Teléfonos</td>
+          <td>2021</td>
+          <td>
+            <button class="editar" onclick="editar(0)">Editar</button>
+            <button class="eliminar" onclick="eliminar(0)">Eliminar</button>
+          </td>
+        </tr>
+  
+        <tr>
+          <td>MacBook</td>
+          <td>Portátiles</td>
+          <td>2023</td>
+          <td>
+            <button class="editar" onclick="editar(1)">Editar</button>
+            <button class="eliminar" onclick="eliminar(1)">Eliminar</button>
+          </td>
+        </tr>
+  
+        <tr>
+          <td>iPad</td>
+          <td>Tablets</td>
+          <td>2022</td>
+          <td>
+            <button class="editar" onclick="editar(2)">Editar</button>
+            <button class="eliminar" onclick="eliminar(2)">Eliminar</button>
+          </td>
+        </tr>
+  
+      </tbody>
+  
+    </table>
+  
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
